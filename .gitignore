@@ -33,3 +33,9 @@ logs/
 coverage/
 .coverage
 htmlcov/
+
+# Data
+data/
+
+# Session
+.session-id
